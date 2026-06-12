@@ -15,7 +15,7 @@ module.exports = defineConfig({
       browserName: 'chromium',   // chrome
    //   browserName: 'webkit',     // for safari
       headless: false,
-      screenshot:'off',
+      screenshot:'on',
       trace:'off',
       retries: 0,
 
